@@ -11,7 +11,7 @@ Junior software engineer based in Roodepoort, Gauteng. I build web and mobile ap
 
 ## Projects
 
-- [Problem Solver Coach](https://github.com/Popomompe/problem-solver-coach): Flutter app that guides you through solving a problem
+- [Problem Solver Coach](https://github.com/Popomompe/problem-solver-coach): Flutter app that guides you through solving a problem: ([live demo] (https://popomompe.github.io/problem-solver-coach/))
 - [Popos HouseHaven](https://github.com/Popomompe/Popos-HouseHaven): Real estate listings website in HTML, CSS, and JavaScript ([live demo](https://popomompe.github.io/Popos-HouseHaven/))
 - [Data Cleaning Tool](https://github.com/Popomompe/data-cleaning-tool): Python script that cleans and validates CSV data
 - [Inventory Tracking System](https://github.com/Popomompe/inventory-tracking-system): Excel stock tracker with formulas and a dashboard
